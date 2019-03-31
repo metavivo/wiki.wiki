@@ -15,3 +15,5 @@ It's very easy to make some words **bold** and other words *italic* with Markdow
 
 ***
 
+[Link to another page](https://github.com/metavivo/wiki/wiki/_new)
+
